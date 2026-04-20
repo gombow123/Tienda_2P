@@ -1,0 +1,124 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body.pagina {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e8f5e9; 
+    color: #1b5e20; 
+}
+
+
+.header {
+    background-color: #2e7d32; 
+    padding: 20px;
+    text-align: center;
+}
+
+.header__titulo {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+
+.menu__lista {
+    list-style: none;
+    display: flex;
+    justify-content: right;
+    gap: 15px;
+}
+
+.menu__link {
+    text-decoration: none;
+    color: #c8e6c9; 
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.menu__link:hover {
+    background-color: #66bb6a; 
+    color: white;
+}
+
+/* MAIN */
+.contenido {
+    width: 100%;
+    max-width: 1500px;
+    margin: 30px auto;
+}
+
+/* SECCIONES */
+.seccion1 {
+    background-color: #c8e6c9;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 6px solid #2e7d32;
+    border-radius: 30px;
+}
+
+.imagen {
+    height: 300px;
+    width: 550px;
+    border-radius: 30px;
+    margin: 20px;
+    padding: auto;
+    
+}
+
+.seccion2 {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 6px solid #2e7d32;
+    border-radius: 30px;
+}
+
+.seccion3 {
+    background-color: #c8e6c9;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 6px solid #2e7d32;
+    border-radius: 30px;
+}
+
+.seccion4 {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 6px solid #2e7d32;
+    border-radius: 30px;
+}
+
+.seccion__titulo {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #2e7d32;
+    text-align: center;
+}
+
+.seccion__texto {
+    font-size: 25px;
+    text-align: center;
+    color: #33691e;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #1b5e20; /* verde oscuro */
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.footer__texto {
+    color: white;
+    font-size: 14px;
+}
